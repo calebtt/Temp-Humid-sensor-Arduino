@@ -1,15 +1,25 @@
-Arduino IDE project
 # Temp-Humid-sensor-Arduino
-Arduino temp and humidity sensor on an Arduino Uno Wifi Rev2 (ATmega4809 8-bit microcontroller)
-<ul>
-Parts:
-  <li>-SSD1306 oled display on I2C bus (128 x 64 pix)</li>
-<li>-DHT11 temp & humidity sensor on digital pins</li>
-<li>-Valefod DC 5V Relay Module 1-Channel on digital pins</li>
-<li>-Rotary encoder 5 pin on digital pins</li>
-</ul>
-<ul>
-  Features:
-  <li>Oled displays temp and humidity info, current relay activation range</li>
-  <li>rotation of rotary encoder used for setting  the current relay activation temp</li>
-</ul>
+
+An Arduino temperature and humidity monitor with an OLED display and a relay that switches at a temperature you set with a rotary encoder.
+
+## Hardware
+
+Arduino Uno WiFi Rev2 (ATmega4809), with:
+
+- SSD1306 OLED display (128x64) on the I2C bus
+- DHT11 temperature and humidity sensor
+- 1-channel 5 V relay module
+- 5-pin rotary encoder
+
+## Features
+
+- The OLED shows temperature, humidity, and the current relay activation setting.
+- Turning the rotary encoder sets the temperature at which the relay switches.
+
+## Software
+
+Arduino IDE sketch (`temphumid_main.ino` plus headers). Libraries it includes: Adafruit GFX, Adafruit SSD1306, DHT sensor library with the non-blocking DHT library, SimpleRotary, WiFiNINA, SD, SPI, and Wire. Install them from the Library Manager, then select the Uno WiFi Rev2 board and upload.
+
+## Status
+
+Small hobby project, with no tests and no wiring diagram yet. Pin assignments are in the source files.
